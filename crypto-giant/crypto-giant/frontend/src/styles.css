@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; padding: 20px; background:#f5f7fb; }
+.card { background:white; padding:16px; border-radius:8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin:8px; }
+.auth-root { display:flex; flex-direction:column; align-items:center; }
+.auth-forms { display:flex; gap:20px; }
+input, select { display:block; margin:8px 0; padding:8px; width:100%; }
+button { padding:8px 12px; margin-top:8px; }
+
+.dashboard header { display:flex; justify-content:space-between; align-items:center; }
+.instruments { display:flex; gap:12px; margin-top:12px; }
+.instrument-card { width:200px; text-align:center; }
+.trade-pane { display:flex; gap:12px; margin-top:12px; }
+.orders { margin-top:16px; }
+table { width:100%; border-collapse:collapse; }
+td, th { border:1px solid #eee; padding:8px; text-align:left; }
